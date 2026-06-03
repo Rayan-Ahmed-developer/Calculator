@@ -1,5 +1,5 @@
 import React from "react"
-import Calculater from "./components/calculater"
+import Calculater from "./components/Calculater"
 
 function App() {
   
